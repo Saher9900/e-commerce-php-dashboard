@@ -1,1 +1,1 @@
-<?= "view" ?>
+<a href="?user=add" class="btn btn-primary">Go to add users</a>
