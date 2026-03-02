@@ -1,3 +1,4 @@
+<?php session_start() ?>
 <?php include './style/navbar.php' ?>
 <?php include './style/sidebar.php' ?>
 <?php
