@@ -1,0 +1,1 @@
+<a href="?product=add" class="btn btn-primary">Go to Add Product</a>
